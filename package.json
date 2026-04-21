@@ -1,0 +1,28 @@
+{
+  "name": "consent-mode-audit",
+  "version": "0.1.0",
+  "description": "Local-first auditor for Google Consent Mode behavior, with a focus on Google Ads readiness for the June 15, 2026 ad_storage change.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "consent-audit": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "audit": "tsx src/cli.ts",
+    "audit:example": "tsx src/cli.ts --config examples/example-site.config.json",
+    "clean": "rimraf dist output/run-*"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "rimraf": "^5.0.5",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
