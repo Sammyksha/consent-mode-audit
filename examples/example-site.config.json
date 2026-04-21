@@ -4,7 +4,7 @@
   "scenarios": ["fresh-visit", "accept-all", "deny-all"],
   "bannerTimeoutMs": 10000,
   "postInteractionWaitMs": 5000,
-  "headless": true,
+  "headless": false,
   "bannerSelectors": {
     "container": "#onetrust-banner-sdk, #CybotCookiebotDialog, [data-testid='uc-default-banner'], #usercentrics-root",
     "acceptAllText": ["Accept All", "Accept all cookies", "Allow all", "Alles akzeptieren"],
